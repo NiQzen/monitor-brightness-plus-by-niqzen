@@ -11,6 +11,7 @@ Works on every Stream Deck model with keys. On a Stream Deck +, you can also use
 - **The sun follows the brightness:** its rays grow and the key glows brighter as the monitor gets brighter.
 - **Press feedback:** every key press answers with a short ripple, and the touch strip lights up when you press the dial.
 - **Touch strip (Stream Deck +):** a brightness slider with the monitor's name, and a Night Light slider that shows the colour you get, from cool daylight to warm orange.
+- **Your touch strip background, if you prefer:** make the strip transparent and the slider sits on top of the background you picked in Stream Deck.
 
 ## Brightness on a dial (Stream Deck +)
 - **Rotate:** adjust brightness by a configurable step (1–25%)
@@ -45,6 +46,11 @@ The key and the touch strip show whether Night Light is on, also when it is chan
 Set **Monitor #** to control one monitor per key or dial, or `0` to control all DDC/CI monitors together. The touch strip shows which monitor a dial controls.
 
 ![Every monitor on its own dial](images/monitors.png)
+
+## Touch strip background
+Every dial can use the plugin's own glowing background (default) or be **transparent**, so your own Stream Deck touch strip background shows behind the slider, as in version 1.1. Turn on **Background → Transparent** in the dial's settings. The text gets a soft outline so it stays readable on any picture.
+
+![Transparent touch strip](images/transparent.png)
 
 ## Settings
 - **Title:** the name shown on the key or the touch strip

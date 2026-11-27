@@ -1,13 +1,23 @@
 # Monitor Brightness Plus for Stream Deck
 
+![Monitor Brightness Plus](images/cover.png)
+
 Control the brightness of your external monitors (DDC/CI) and Windows Night Light right from your Stream Deck.
 
 Works on every Stream Deck model with keys. On a Stream Deck +, you can also use the dials and the touch strip.
+
+## Made for the Stream Deck display
+- **Smooth animations at 30 fps:** the brightness ring fills up and the number glides to each new value; Night Light fades between on and off.
+- **The sun follows the brightness:** its rays grow and the key glows brighter as the monitor gets brighter.
+- **Press feedback:** every key press answers with a short ripple, and the touch strip lights up when you press the dial.
+- **Touch strip (Stream Deck +):** a brightness slider with the monitor's name, and a Night Light slider that shows the colour you get, from cool daylight to warm orange.
 
 ## Brightness on a dial (Stream Deck +)
 - **Rotate:** adjust brightness by a configurable step (1–25%)
 - **Press or tap:** 100%
 - **Hold or long-tap:** 0%
+
+![Brightness on the Stream Deck + dials](images/dial.png)
 
 ## Brightness on a key
 Choose what each key does:
@@ -16,20 +26,33 @@ Choose what each key does:
 - **Set a fixed level**, e.g. 70%
 - **Cycle through levels**, e.g. `100, 50, 0`
 
-The key can show the current brightness as its title.
+The key shows the current brightness in a ring around the sun, and its title.
+
+![Brightness keys](images/keys.png)
 
 ## Night Light
-- **On a key:** toggle, turn on or turn off Windows Night Light
+- **On a key:** toggle, turn on or turn off Windows Night Light. The key shows *ON* with the strength, or *OFF*.
 - **On a dial:** rotate to change its strength, press or tap to turn it on or off
 - **Schedule:** turn Night Light on and off at set times, e.g. on at 21:00 and off at 07:00. It follows the Windows clock, and you can still switch it by hand in between.
 
 The key and the touch strip show whether Night Light is on, also when it is changed in Windows.
 
+![Night Light on keys and dials](images/night-light.png)
+
+![Night Light schedule](images/schedule.png)
+
+## Several monitors
+Set **Monitor #** to control one monitor per key or dial, or `0` to control all DDC/CI monitors together. The touch strip shows which monitor a dial controls.
+
+![Every monitor on its own dial](images/monitors.png)
+
 ## Settings
+- **Title:** the name shown on the key or the touch strip
 - **Monitor #:** `0` controls all DDC/CI monitors together; enter `1`, `2`, … to control one monitor. With several monitors, add one action per monitor.
 - **Key action**, **Level**, **Levels**, **Show level** (brightness key)
 - **Step / Dial step:** percentage per key press or dial click
 - **Hold time:** how long to hold before brightness goes to 0%
+- **Background → Transparent** (dials): show your Stream Deck touch strip background behind the slider instead of the plugin's own
 - **Schedule**, **Turn on at**, **Turn off at** (Night Light, shared by all Night Light keys and dials)
 
 ## Setup
@@ -51,6 +74,14 @@ If Night Light is also scheduled in Windows Settings, turn that schedule off so 
 No data leaves your computer.
 
 ## Release notes
+
+### 1.2.0
+- **New look:** every key and the touch strip are redrawn, with smooth 30 fps animations. The brightness ring fills up and the number glides to each new value, the sun's rays grow with the brightness, and every press answers with a ripple.
+- **New touch strip:** a brightness slider with the monitor's name and a glow that follows the brightness. Night Light gets a slider that shows the colour you get, from cool to warm.
+- **New Night Light key:** a moon with *ON · strength* or *OFF*, fading between the two.
+- **Transparent touch strip, if you prefer:** turn on *Background → Transparent* in a dial's settings to keep your own touch strip background, as in 1.1.
+- The key title is now set with **Title** in the action's settings, on keys as well as dials.
+- **Fix: Night Light works again on current Windows 11 builds.** It now uses the same Night Light settings as Windows Settings, so a new strength shows right away.
 
 ### 1.1.0
 - **New: Night Light schedule.** Turn on **Schedule** in the settings of any Night Light key or dial and pick when Night Light turns on and off, for example on at 21:00 and off at 07:00.

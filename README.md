@@ -12,6 +12,7 @@ Works on every Stream Deck model with keys. On a Stream Deck +, you can also use
 - **Press feedback:** every key press answers with a short ripple, and the touch strip lights up when you press the dial.
 - **Touch strip (Stream Deck +):** a brightness slider with the monitor's name, and a Night Light slider that shows the colour you get, from cool daylight to warm orange.
 - **Your touch strip background, if you prefer:** make the strip transparent and the slider sits on top of the background you picked in Stream Deck.
+- **Prefer the old look?** Set **Style → Classic** and any key or dial looks exactly as it did in version 1.1.
 
 ## Brightness on a dial (Stream Deck +)
 - **Rotate:** adjust brightness by a configurable step (1–25%)
@@ -52,7 +53,13 @@ Every dial can use the plugin's own glowing background (default) or be **transpa
 
 ![Transparent touch strip](images/transparent.png)
 
+## Classic style
+Used to the look of version 1.1? Set **Style → Classic (version 1.1)** in a key's or dial's settings. Brightness keys go back to the plain logo with the level as the key title, Night Light keys to the plain moon, and dials to Stream Deck's standard layout on your own touch strip background. Everything else works the same. You can choose the style for each key and dial on its own.
+
+![Modern and Classic style side by side](images/classic.png)
+
 ## Settings
+- **Style:** *Modern* (default) or *Classic (version 1.1)*, the look of earlier versions
 - **Title:** the name shown on the key or the touch strip
 - **Monitor #:** `0` controls all DDC/CI monitors together; enter `1`, `2`, … to control one monitor. With several monitors, add one action per monitor.
 - **Key action**, **Level**, **Levels**, **Show level** (brightness key)
@@ -86,6 +93,7 @@ No data leaves your computer.
 - **New touch strip:** a brightness slider with the monitor's name and a glow that follows the brightness. Night Light gets a slider that shows the colour you get, from cool to warm.
 - **New Night Light key:** a moon with *ON · strength* or *OFF*, fading between the two.
 - **Transparent touch strip, if you prefer:** turn on *Background → Transparent* in a dial's settings to keep your own touch strip background, as in 1.1.
+- **Classic style:** prefer the look you are used to? Set *Style → Classic (version 1.1)* on any key or dial to bring back the 1.1 look.
 - The key title is now set with **Title** in the action's settings, on keys as well as dials.
 - **Fix: Night Light works again on current Windows 11 builds.** It now uses the same Night Light settings as Windows Settings, so a new strength shows right away.
 
